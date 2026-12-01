@@ -26,6 +26,7 @@ I am open to research discussions and collaboration opportunities. Please feel f
 
 
 # 🔥 News
+- [2026.12] 🎉🎉 Two papers are accepted by **AAAI 2027**.
 - [2026.09] 🎉🎉 One paper is accepted by **NeurIPS 2026**.
 - [2026.08] 🎉🎉 One paper is accepted by **EMNLP 2026**.
 - [2026.05] 🎉🎉 One paper is accepted by **KDD 2026**.
@@ -51,7 +52,9 @@ I am open to research discussions and collaboration opportunities. Please feel f
 
 - [Invariant Learning on Heterogeneous Graphs via Subgraph Environment Inference](https://dl.acm.org/doi/abs/10.1145/3774904.3792342) [**WWW 2026**]<br><span style="font-size: 80%;"><i>Yanghui Fu, Yunfei Wang, Hao Zou, Yue He, Haotian Wang, Qing Cheng, Guangquan Cheng, <strong>Shixuan Liu</strong>✉</i></span>
 
-- [L³C: Leaf-Centric Continuous Codes for Natural Language-Driven Table Discovery](https://icde2026.github.io/accepted-papers.html) [**ICDE 2026**]<br><span style="font-size: 80%;"><i>Qiyuan Zhang*, Ruochun Jin, Jixin Zhang, Yuhua Tang, Xiang Zhao, <strong>Shixuan Liu</strong>✉</i></span>
+- [L³C: Leaf-Centric Continuous Codes for Natural Language-Driven Table Discovery](https://icde2026.github.io/accepted-papers.html) [**ICDE 2026**]<br><span style="font-size: 80%;"><i>Qiyuan Zhang, Ruochun Jin, Jixin Zhang, Yuhua Tang, Xiang Zhao, <strong>Shixuan Liu</strong>✉</i></span>
+
+- [DPG-PFN: A Prior-Data Fitted Graph Foundation Model with Dynamic Prompting for Multi-Granularity Tasks](https://openreview.net/forum?id=s9KEu6zesi) [**AAAI 2027**]<br><span style="font-size: 80%;"><i>Qiyuan Zhang, Ruochun Jin, Hao Zou, Renzhe Xu, Jinlong Tian, Yang Shi, Haoang Chi, Yuhua Tang, Ziwei Zhang, <strong>Shixuan Liu</strong>✉</i></span>
 
 - [Graph-Attention-Based Causal Discovery With Trust Region-Navigated Clipping Policy Optimization](https://ieeexplore.ieee.org/document/9580556) [**IEEE TCYB**]<br><span style="font-size: 80%;"><i><strong>Shixuan Liu</strong>, Yanghe Feng✉, Keyu Wu, Guangquan Cheng, Jincai Huang, Zhong Liu</i></span>
 
@@ -76,6 +79,8 @@ I am open to research discussions and collaboration opportunities. Please feel f
 - [RoME: Domain-Robust Mixture-of-Experts for MILP Solution Prediction across Domains](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3071ed272658c4418309962ba7b94ec8-Abstract-Conference.html) [**NeurIPS 2025**]<br><span style="font-size: 80%;"><i>Tianle Pu, Zijie Geng, Haoyang Liu, <strong>Shixuan Liu</strong>, Jie Wang, Li Zeng, Chao Chen, Changjun Fan</i></span>
 
 - [Unstitching the Chimera: Frame-Level Risk and Train-Free Mitigation for Video Hallucination](https://cvpr.thecvf.com/virtual/2026/poster/39603) [**CVPR 2026**]<br><span style="font-size: 80%;"><i>Songyuan Yang, Guijian Tang, Kun Hu, Haotian Wang, <strong>Shixuan Liu</strong>, Wenjing Yang, Long Lan, Huibin Tan</i></span>
+
+- [OmniPack: Unified Token Compression for Efficient Omni-modal Large Language Models](https://openreview.net/forum?id=MotVBZ1Nsm) [**AAAI 2027**]<br><span style="font-size: 80%;"><i>Wanshun Su, Yang Shi, Feihu Liu, Ziwen Yu, Yan Min, Zhuoran Zhang, Qixun Wang, Haotian Wang,  <strong>Shixuan Liu</strong>, Yuanxing Zhang, Peng Wu, Chengfu Huo, Liang Ding</i></span>
 
 - [CoCo-MILP: Inter-Variable Contrastive and Intra-Constraint Competitive MILP Solution Prediction](https://ojs.aaai.org/index.php/AAAI/article/view/39675) [**AAAI 2026**]<br><span style="font-size: 80%;"><i>Tianle Pu, Jianing Li, Yingying Gao, <strong>Shixuan Liu</strong>, Zijie Geng, Haoyang Liu, Chao Chen, Changjun Fan</i></span>
 
