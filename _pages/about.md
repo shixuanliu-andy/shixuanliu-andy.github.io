@@ -21,7 +21,7 @@ redirect_from:
 I am an Assistant Professor at the Intelligent Game and Decision Lab. From 2015 to 2024, I earned my bachelor’s and doctoral degrees in Management Science and Engineering from the College of Systems Engineering, National University of Defense Technology, under the supervision of Prof. Zhong Liu (刘忠) and Prof. [Changjun Fan (范长俊)](https://scholar.google.fr/citations?user=z0Keb0sAAAAJ&hl=zh-CN). I was also a visiting Ph.D. student at Tsinghua University from 2022 to 2024, advised by Prof. [Peng Cui (崔鹏)](https://scholar.google.fr/citations?user=G8x97ZgAAAAJ&hl=zh-CN).
 
 
-I have published over 30 papers in top-tier journals and conferences, including IEEE TPAMI, IEEE TKDE, NeurIPS, ICML, KDD, WWW, ICDE, CVPR, and AAAI. My research aims to develop generalizable AI systems capable of reasoning over complex structured data, including graphs, knowledge bases, tables, and dynamical systems. My primary research interests lie in three closely related areas:
+I have published over 20 research papers in leading computer science journals and conferences, including IEEE TPAMI, IEEE TKDE, NeurIPS, ICML, KDD, WWW, ICDE, CVPR, and AAAI. My research aims to develop generalizable AI systems capable of reasoning over complex structured data, including graphs, knowledge bases, tables, and dynamical systems. My primary research interests lie in three closely related areas:
 
 1. **Neural and Symbolic Reasoning:** Developing reasoning algorithms for large language models and knowledge graphs, with an emphasis on logical and compositional reasoning.
 2. **Out-of-Distribution Generalization:** Developing learning algorithms that generalize across distributions, structural configurations, and system scales.
