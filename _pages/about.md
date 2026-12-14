@@ -20,7 +20,12 @@ redirect_from:
 # 👋 About Me
 I am an Assistant Professor at the Intelligent Game and Decision Lab. From 2015 to 2024, I earned my bachelor’s and doctoral degrees in Management Science and Engineering from the College of Systems Engineering, National University of Defense Technology, under the supervision of Prof. Zhong Liu (刘忠) and Prof. [Changjun Fan (范长俊)](https://scholar.google.fr/citations?user=z0Keb0sAAAAJ&hl=zh-CN). I was also a visiting Ph.D. student at Tsinghua University from 2022 to 2024, advised by Prof. [Peng Cui (崔鹏)](https://scholar.google.fr/citations?user=G8x97ZgAAAAJ&hl=zh-CN).
 
-I have published over 20 papers in top-tier journals and conferences, including IEEE TPAMI, IEEE TKDE, The Innovation, NeurIPS, ICML, KDD, WWW, ICDE, CVPR, and AAAI. My primary research interests include: 1) **Logical Reasoning** — encompassing both logical/mathematical reasoning with LLMs and rule learning on knowledge graphs; 2) **OOD Generalization** — with a focus on higher-order and complex data such as graphs, heterogeneous information networks, and dynamic systems; 3) **Database Management** — focusing on the representation, processing, and querying of tables; and 4) **Foundation Models** — with particular emphasis on prior-fitted networks and their applications in AI4S domains.
+
+I have published over 30 papers in top-tier journals and conferences, including IEEE TPAMI, IEEE TKDE, NeurIPS, ICML, KDD, WWW, ICDE, CVPR, and AAAI. My research aims to develop generalizable AI systems capable of reasoning over complex structured data, including graphs, knowledge bases, tables, and dynamical systems. My primary research interests lie in three closely related areas:
+
+1. **Neural and Symbolic Reasoning:** Developing reasoning algorithms for large language models and knowledge graphs, with an emphasis on logical and compositional reasoning.
+2. **Out-of-Distribution Generalization:** Developing learning algorithms that generalize across distributions, structural configurations, and system scales.
+3. **Foundation Models for Structured Data:** Developing foundation models and prior-driven learning approaches for structured data understanding, data management, and AI for Science (AI4S).
 
 I am open to research discussions and collaboration opportunities. Please feel free to contact me at liushixuan@nudt.edu.cn or szftandy@hotmail.com.
 
